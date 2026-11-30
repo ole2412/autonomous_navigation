@@ -1,6 +1,7 @@
 # Autonomous Navigation in ROS2
 
-In this work we built a differential drive robot with online asynchronous SLAM and autonomous navigation with ROS2 and Gazebo. 
+In this work I built a differential drive robot with online asynchronous SLAM and autonomous navigation with ROS2 and Gazebo.
+My main contribution is upgrading to ROS2 Jazzy and Gazebo Harmonic.
 
 **[Project Page](https://ole2412.github.io/autonomous_navigation/)**
 
@@ -16,15 +17,12 @@ The system is split into three independent launch domains that communicate via R
 
 ## Prerequisites
 
-- **ROS2 Jazzy** (other versions may require adaptations)
+- **ROS2 Jazzy**
+- **Gazebo Harmonic**
 - **[slam_toolbox](https://github.com/SteveMacenski/slam_toolbox)**
 - **[nav2](https://docs.nav2.org/rolling/getting_started/build_and_install/local_installation/#local-installation)**
 - **[colcon](https://colcon.readthedocs.io/en/released/user/installation.html)**
 
-<!-- Install colcon with:
-```bash
-sudo apt install python3-colcon-common-extensions
-``` -->
 
 ## Installation
 
@@ -38,38 +36,6 @@ colcon build --symlink-install
 source /opt/ros/jazzy/setup.bash
 source install/setup.bash
 ```
-
-<!-- ### Basic Simulation
-
-Launch the Gazebo simulator with an empty world:
-```bash
-ros2 launch ros_gz_sim gz_sim.launch.py gz_args:="-r empty.sdf"
-```
-
-Spawn the robot into Gazebo:
-```bash
-ros2 run ros_gz_sim create -topic robot_description -name my_bot
-```
-
-Load and activate the differential controller:
-```bash
-ros2 run controller_manager spawner diff_cont
-```
-
-Start RViz with the configuration:
-```bash
-rviz2 -d src/my_bot/config/drive.rviz
-``` -->
-
-<!-- ### Teleoperation
-
-**Option 1: RViz GUI Panel**
-Use the teleop panel in RViz to control the robot.
-
-**Option 2: Keyboard Control**
-```bash
-ros2 run teleop_twist_keyboard teleop_twist_keyboard
-``` -->
 
 ## Quick Start
 
